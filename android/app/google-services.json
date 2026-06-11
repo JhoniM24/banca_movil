@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "213310923440",
+    "project_id": "smartbank-ec-9c398",
+    "storage_bucket": "smartbank-ec-9c398.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213310923440:android:09fbf49a35bd54e3f49175",
+        "android_client_info": {
+          "package_name": "com.example.smartbank_ec"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI3WQ9jMfQXfHnQmT359uSqV89S7RgKWA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
